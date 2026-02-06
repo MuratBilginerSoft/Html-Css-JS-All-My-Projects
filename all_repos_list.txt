@@ -1,0 +1,43 @@
+# Tüm Repolar (Public + Private)
+
+## PUBLIC
+1. Html-Css-JS-All-My-Projects | PUBLIC
+2. Flask-Web-App-All-My-Projects | PUBLIC
+3. Python-All-My-Projects | PUBLIC
+4. CSharp-Form-App-All-My-Projects | PUBLIC
+5. CSharp-Console-All-My-Projects | PUBLIC
+6. Vibe-Model-Switcher-4-GLM | PUBLIC
+7. FnF-Delete-Desktop-App | PUBLIC
+8. FrontEnd_Developer_RoadMap | PUBLIC
+9. Backend-Developer-RoadMap | PUBLIC
+10. Mobile-Developer-RoadMap | PUBLIC
+11. JQuery-Tutorial | PUBLIC
+12. PyPrintClear | PUBLIC
+15. PyCacheCleaner | PUBLIC
+16. CssSortify | PUBLIC
+26. ReQBodyMan | PUBLIC
+32. PyHeroKit | PUBLIC
+33. PyEditCraft | PUBLIC
+34. CounterLetter | PUBLIC
+
+## PRIVATE
+39. CSharp-Desktop-App-Private | PRIVATE
+40. MedcemSatisPortal | PRIVATE
+41. E-Tender-Portal | PRIVATE
+42. BuradaBuluruz-Entegrator | PRIVATE
+44. BrainyTech-Web-Ecosystem | PRIVATE
+45. Brainy-Paynex-Ecosystem | PRIVATE
+46. BrainyTech-Payment-Ecosystem | PRIVATE
+47. CheckerMan-EcoSystem | PRIVATE
+50. BrainyTech-Web-App | PRIVATE
+52. E-Tender-DocMan | PRIVATE
+53. ReadHub-Desktop-App | PRIVATE
+54. E-Tender-Portal-App | PRIVATE
+55. Parqly | PRIVATE
+56. MedcemOfferFormApp | PRIVATE
+58. MuratBilginerPortfolioWebApp | PRIVATE
+59. KeyBox | PRIVATE
+60. BrainyExtensions | PRIVATE
+61. NotePlus | PRIVATE
+63. Medcem-Purchase-Portal | PRIVATE
+64. C-Sharp-Release-Exe-Projects | PRIVATE
